@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.example.latihanintent2.app-merged_res-19:/layout_activity_komentar.xml.flat",
+        "source": "com.example.latihanintent2.app-main-21:/layout/activity_komentar.xml"
+    },
+    {
+        "merged": "com.example.latihanintent2.app-merged_res-19:/layout_activity_main.xml.flat",
+        "source": "com.example.latihanintent2.app-main-21:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.latihanintent2.app-merged_res-19:/layout_activity_about.xml.flat",
+        "source": "com.example.latihanintent2.app-main-21:/layout/activity_about.xml"
+    },
+    {
+        "merged": "com.example.latihanintent2.app-merged_res-19:/layout_activity_profil.xml.flat",
+        "source": "com.example.latihanintent2.app-main-21:/layout/activity_profil.xml"
+    },
+    {
+        "merged": "com.example.latihanintent2.app-merged_res-19:/drawable_gedung.png.flat",
+        "source": "com.example.latihanintent2.app-main-21:/drawable/gedung.png"
+    },
+    {
+        "merged": "com.example.latihanintent2.app-merged_res-19:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.example.latihanintent2.app-main-21:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.latihanintent2.app-merged_res-19:/layout_activity_splash_screen.xml.flat",
+        "source": "com.example.latihanintent2.app-main-21:/layout/activity_splash_screen.xml"
+    },
+    {
+        "merged": "com.example.latihanintent2.app-merged_res-19:/layout_activity_register.xml.flat",
+        "source": "com.example.latihanintent2.app-main-21:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.latihanintent2.app-merged_res-19:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "com.example.latihanintent2.app-main-21:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.latihanintent2.app-merged_res-19:/layout_activity_nilai_wawancara.xml.flat",
+        "source": "com.example.latihanintent2.app-main-21:/layout/activity_nilai_wawancara.xml"
+    },
+    {
+        "merged": "com.example.latihanintent2.app-merged_res-19:/drawable_logo.png.flat",
+        "source": "com.example.latihanintent2.app-main-21:/drawable/logo.png"
+    }
+]

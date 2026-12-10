@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tentang Aplikasi"
+            android:textColor="#6200EE"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Aplikasi ini dibuat sebagai latihan Android Studio untuk mempelajari ScrollView, GridView, CardView, Intent, Linear Layout, dan Multi Layout (banyak Activity dalam satu aplikasi).\n\nFitur:\n- Menu utama dengan GridView dan CardView\n- Konversi nilai mahasiswa\n- Hitung luas dan keliling bangun datar\n- Form register pengguna baru"
+            android:textSize="15sp" />
+    </LinearLayout>
+</ScrollView>

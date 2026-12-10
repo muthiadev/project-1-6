@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">KonversiNilaiX</string>
+    <string name="kampus">UNIVERSITAS HANG TUAH PEKANBARU</string>
+    <string name="title_nilai">Nilai Mahasiswa</string>
+    <string name="title_petunjuk">Petunjuk Penggunaan</string>
+    <string name="title_tentang">Tentang Aplikasi</string>
+
+    <string name="menu_nilai">NILAI MAHASISWA</string>
+    <string name="menu_petunjuk">PETUNJUK PENGGUNAAN</string>
+    <string name="menu_tentang">TENTANG APLIKASI</string>
+    <string name="menu_exit">EXIT</string>
+
+    <string name="hint_nama">Nama Mahasiswa</string>
+    <string name="hint_tugas">Nilai Tugas</string>
+    <string name="hint_kehadiran">Nilai Kehadiran</string>
+    <string name="hint_uts">Nilai UTS</string>
+    <string name="hint_uas">Nilai UAS</string>
+    <string name="hint_angka">Nilai Angka</string>
+    <string name="hint_huruf">Nilai Huruf</string>
+    <string name="btn_hitung">HITUNG</string>
+    <string name="btn_reset">RESET</string>
+
+    <string name="petunjuk_isi">1. Pilih menu NILAI MAHASISWA di halaman utama.\n\n2. Isi Nama Mahasiswa, Nilai Tugas, Nilai Kehadiran, Nilai UTS, dan Nilai UAS. Setiap nilai berkisar 0 sampai 100.\n\n3. Tekan tombol HITUNG. Nilai Angka dan Nilai Huruf akan muncul otomatis.\n\n4. Tekan RESET untuk mengosongkan semua isian.\n\nBobot penilaian:\nTugas 20%, Kehadiran 10%, UTS 30%, UAS 40%\n\nKonversi nilai huruf:\n80 - 100 = A\n70 - 79,99 = B\n60 - 69,99 = C\n50 - 59,99 = D\n0 - 49,99 = E</string>
+    <string name="tentang_isi">Aplikasi KonversiNilaiX digunakan untuk menghitung nilai akhir mahasiswa dan mengonversinya menjadi nilai huruf dengan kondisi if else if.\n\nVersi: 1.0\nDibuat oleh: Kevin Marcelian Dinata\nNIM: 24071016</string>
+    <string name="pesan_kosong">Semua isian harus diisi</string>
+    <string name="pesan_range">Nilai harus antara 0 sampai 100</string>
+</resources>

@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/drawable_ic_exit.xml.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/drawable/ic_exit.xml"
+    },
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/drawable_ic_shapes.xml.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/drawable/ic_shapes.xml"
+    },
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/drawable_logos_small.png.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/drawable/logos_small.png"
+    },
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/layout_activity_about.xml.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/layout/activity_about.xml"
+    },
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/layout_activity_nilai.xml.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/layout/activity_nilai.xml"
+    },
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/layout_activity_register.xml.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/layout_item_menu.xml.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/layout/item_menu.xml"
+    },
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/layout_activity_bangun_datar.xml.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/layout/activity_bangun_datar.xml"
+    },
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/drawable_ic_person_add.xml.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/drawable/ic_person_add.xml"
+    },
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/drawable_ic_info.xml.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/drawable/ic_info.xml"
+    },
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/layout_activity_main.xml.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.kevin.gridviewcardviewx.app-merged_res-29:/drawable_ic_school.xml.flat",
+        "source": "com.kevin.gridviewcardviewx.app-main-31:/drawable/ic_school.xml"
+    }
+]

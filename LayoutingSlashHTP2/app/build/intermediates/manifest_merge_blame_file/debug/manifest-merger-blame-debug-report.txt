@@ -1,0 +1,89 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.latihanintent2"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+8-->D:\project-2\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="30" />
+9-->D:\project-2\app\src\main\AndroidManifest.xml
+10
+11    <application
+11-->D:\project-2\app\src\main\AndroidManifest.xml:5:5-28:19
+12        android:allowBackup="true"
+12-->D:\project-2\app\src\main\AndroidManifest.xml:6:9-35
+13        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+13-->[androidx.core:core:1.5.0] C:\Users\acer\.gradle\caches\transforms-3\53496b1e5628890f163d08700ee318b5\transformed\core-1.5.0\AndroidManifest.xml:24:18-86
+14        android:debuggable="true"
+15        android:extractNativeLibs="false"
+16        android:icon="@mipmap/ic_launcher"
+16-->D:\project-2\app\src\main\AndroidManifest.xml:7:9-43
+17        android:label="Layoutings"
+17-->D:\project-2\app\src\main\AndroidManifest.xml:8:9-35
+18        android:roundIcon="@mipmap/ic_launcher_round"
+18-->D:\project-2\app\src\main\AndroidManifest.xml:9:9-54
+19        android:supportsRtl="true"
+19-->D:\project-2\app\src\main\AndroidManifest.xml:10:9-35
+20        android:testOnly="true"
+21        android:theme="@style/Theme.LatihanIntent2" >
+21-->D:\project-2\app\src\main\AndroidManifest.xml:11:9-52
+22
+23        <!-- Activity pertama yang dijalankan -->
+24        <activity
+24-->D:\project-2\app\src\main\AndroidManifest.xml:15:9-20:20
+25            android:name="com.example.latihanintent2.SplashScreen"
+25-->D:\project-2\app\src\main\AndroidManifest.xml:15:19-47
+26            android:exported="true" >
+26-->D:\project-2\app\src\main\AndroidManifest.xml:15:48-71
+27            <intent-filter>
+27-->D:\project-2\app\src\main\AndroidManifest.xml:16:13-19:29
+28                <action android:name="android.intent.action.MAIN" />
+28-->D:\project-2\app\src\main\AndroidManifest.xml:17:17-69
+28-->D:\project-2\app\src\main\AndroidManifest.xml:17:25-66
+29
+30                <category android:name="android.intent.category.LAUNCHER" />
+30-->D:\project-2\app\src\main\AndroidManifest.xml:18:17-77
+30-->D:\project-2\app\src\main\AndroidManifest.xml:18:27-74
+31            </intent-filter>
+32        </activity>
+33        <activity
+33-->D:\project-2\app\src\main\AndroidManifest.xml:22:9-75
+34            android:name="com.example.latihanintent2.MainActivity"
+34-->D:\project-2\app\src\main\AndroidManifest.xml:22:19-47
+35            android:exported="false" />
+35-->D:\project-2\app\src\main\AndroidManifest.xml:22:48-72
+36        <activity
+36-->D:\project-2\app\src\main\AndroidManifest.xml:23:9-77
+37            android:name="com.example.latihanintent2.ProfilActivity"
+37-->D:\project-2\app\src\main\AndroidManifest.xml:23:19-49
+38            android:exported="false" />
+38-->D:\project-2\app\src\main\AndroidManifest.xml:23:50-74
+39        <activity
+39-->D:\project-2\app\src\main\AndroidManifest.xml:24:9-79
+40            android:name="com.example.latihanintent2.RegisterActivity"
+40-->D:\project-2\app\src\main\AndroidManifest.xml:24:19-51
+41            android:exported="false" />
+41-->D:\project-2\app\src\main\AndroidManifest.xml:24:52-76
+42        <activity
+42-->D:\project-2\app\src\main\AndroidManifest.xml:25:9-77
+43            android:name="com.example.latihanintent2.NilaiWawancara"
+43-->D:\project-2\app\src\main\AndroidManifest.xml:25:19-49
+44            android:exported="false" />
+44-->D:\project-2\app\src\main\AndroidManifest.xml:25:50-74
+45        <activity
+45-->D:\project-2\app\src\main\AndroidManifest.xml:26:9-76
+46            android:name="com.example.latihanintent2.AboutActivity"
+46-->D:\project-2\app\src\main\AndroidManifest.xml:26:19-48
+47            android:exported="false" />
+47-->D:\project-2\app\src\main\AndroidManifest.xml:26:49-73
+48        <activity
+48-->D:\project-2\app\src\main\AndroidManifest.xml:27:9-79
+49            android:name="com.example.latihanintent2.KomentarActivity"
+49-->D:\project-2\app\src\main\AndroidManifest.xml:27:19-51
+50            android:exported="false" />
+50-->D:\project-2\app\src\main\AndroidManifest.xml:27:52-76
+51    </application>
+52
+53</manifest>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".NilaiWawancara"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="24dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nilai Wawancara" android:textSize="22sp" android:textStyle="bold" />
+    <EditText android:id="@+id/etKomunikasi" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nilai komunikasi (0-100)" android:inputType="number" />
+    <EditText android:id="@+id/etPengetahuan" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nilai pengetahuan (0-100)" android:inputType="number" />
+    <EditText android:id="@+id/etSikap" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nilai sikap (0-100)" android:inputType="number" />
+    <Button android:id="@+id/btnHitung" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Hitung" />
+    <TextView android:id="@+id/tvHasil" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:textSize="18sp" />
+</LinearLayout>

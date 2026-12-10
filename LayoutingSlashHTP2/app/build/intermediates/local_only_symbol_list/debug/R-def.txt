@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+drawable gedung
+drawable logo
+id btnAbout
+id btnDaftar
+id btnDashboard
+id btnHitung
+id btnKirim
+id btnKomentar
+id btnNilai
+id btnProfil
+id btnRegister
+id etEmail
+id etKomentar
+id etKomunikasi
+id etNama
+id etPengetahuan
+id etPosisi
+id etSikap
+id tvHasil
+id tvKomentar
+layout activity_about
+layout activity_komentar
+layout activity_main
+layout activity_nilai_wawancara
+layout activity_profil
+layout activity_register
+layout activity_splash_screen
+mipmap ic_launcher
+mipmap ic_launcher_round
+style Theme.LatihanIntent2

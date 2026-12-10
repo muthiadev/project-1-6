@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="APLIKASI BANGUN DATAR"
+            android:textColor="#6200EE"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgBentuk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rbPersegi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="Persegi" />
+
+            <RadioButton
+                android:id="@+id/rbPersegiPanjang"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Persegi Panjang" />
+
+            <RadioButton
+                android:id="@+id/rbLingkaran"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lingkaran" />
+        </RadioGroup>
+
+        <EditText
+            android:id="@+id/edUkuran1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Sisi"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/edUkuran2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Lebar"
+            android:inputType="numberDecimal"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btHitungBangun"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Hitung" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <TextView
+                android:id="@+id/tvHasilBangun"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="Hasil akan tampil di sini"
+                android:textSize="16sp" />
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+</ScrollView>

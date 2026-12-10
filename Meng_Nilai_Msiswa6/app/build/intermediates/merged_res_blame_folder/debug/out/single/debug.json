@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.kevin.konversinilaix.app-merged_res-25:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.kevin.konversinilaix.app-main-27:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.kevin.konversinilaix.app-merged_res-25:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.kevin.konversinilaix.app-main-27:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.kevin.konversinilaix.app-merged_res-25:/drawable_logo_hangtuah.png.flat",
+        "source": "com.kevin.konversinilaix.app-main-27:/drawable/logo_hangtuah.png"
+    },
+    {
+        "merged": "com.kevin.konversinilaix.app-merged_res-25:/layout_activity_konversi_nilai.xml.flat",
+        "source": "com.kevin.konversinilaix.app-main-27:/layout/activity_konversi_nilai.xml"
+    },
+    {
+        "merged": "com.kevin.konversinilaix.app-merged_res-25:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.kevin.konversinilaix.app-main-27:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.kevin.konversinilaix.app-merged_res-25:/layout_activity_home.xml.flat",
+        "source": "com.kevin.konversinilaix.app-main-27:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.kevin.konversinilaix.app-merged_res-25:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.kevin.konversinilaix.app-main-27:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.kevin.konversinilaix.app-merged_res-25:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.kevin.konversinilaix.app-main-27:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.kevin.konversinilaix.app-merged_res-25:/layout_activity_tentang.xml.flat",
+        "source": "com.kevin.konversinilaix.app-main-27:/layout/activity_tentang.xml"
+    },
+    {
+        "merged": "com.kevin.konversinilaix.app-merged_res-25:/layout_activity_petunjuk.xml.flat",
+        "source": "com.kevin.konversinilaix.app-main-27:/layout/activity_petunjuk.xml"
+    }
+]
